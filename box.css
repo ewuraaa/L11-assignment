@@ -1,0 +1,36 @@
+.h3{
+    border: solid 7px olivedrab;
+    background-color: burlywood;
+    text-align: center;
+    border-radius: 10px;
+    padding: 5px;
+    margin-left: 130px;
+    margin-right: 130px;
+}
+.em{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-top: solid 5px rebeccapurple;
+    border-bottom: dotted 5px rebeccapurple;
+    background-color: bisque;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.p1{
+    margin-top: 100px;
+    border: dotted 6px brown;
+    background-color: azure;
+    text-align: right;
+    padding: 8px;
+    margin-left: 150px;
+    border-radius: 150px;
+}
+.b1{
+border: solid 12px blanchedalmond;
+padding: 20px;
+background-color: palegreen;
+border-radius: 10px;
+}
+#wall1{
+    float: right;
+}
